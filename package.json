@@ -1,1 +1,19 @@
-{"name":"semay-languages","private":true,"version":"0.1.0","type":"module","workspaces":["packages/*","apps/*","services/*"],"scripts":{"typecheck":"tsc -p tsconfig.json --noEmit","test":"vitest run"},"devDependencies":{"typescript":"^5.7.3","vitest":"^5.1.2"}}
+{
+  "name": "semay-languages",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*", "services/*"],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "dev:learner": "npm run dev --workspace @semay/learner-mobile",
+    "build:learner": "npm run build --workspace @semay/learner-mobile",
+    "cap:add:android": "npm run cap:add:android --workspace @semay/learner-mobile",
+    "cap:sync": "npm run cap:sync --workspace @semay/learner-mobile"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^5.1.2"
+  }
+}
