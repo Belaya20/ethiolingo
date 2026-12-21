@@ -1,0 +1,1 @@
+{"name":"semay-languages","private":true,"version":"0.1.0","type":"module","workspaces":["packages/*","apps/*","services/*"],"scripts":{"typecheck":"tsc -p tsconfig.json --noEmit","test":"vitest run"},"devDependencies":{"typescript":"^5.7.3","vitest":"^5.1.2"}}
