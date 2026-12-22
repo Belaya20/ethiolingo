@@ -1,0 +1,28 @@
+:root{--bg:#f6f7f4;--fg:#1b1f1a;--card:#fff;--mut:#5d655b;--bd:#d9ddd5;--ac:#078930;--acf:#fff;--ok:#e3f3e6;--warn:#f5a623;--chk:#2f7de1;--now:#fcdd09;--hd:#078930;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121512;--fg:#e8ece6;--card:#1c211b;--mut:#9aa496;--bd:#313830;--ac:#4cc96b;--acf:#08210f;--ok:#1f3a25;--now:#8a7a00;--hd:#14391e}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121512;--fg:#e8ece6;--card:#1c211b;--mut:#9aa496;--bd:#313830;--ac:#4cc96b;--acf:#08210f;--ok:#1f3a25;--now:#8a7a00;--hd:#14391e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,"Noto Sans Ethiopic","Abyssinica SIL",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;align-items:center;gap:6px;padding:8px 10px;background:var(--hd);color:#fff}
+header h1{font-size:18px;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:10px;padding:6px 12px}
+header button{background:transparent;color:#fff;border-color:#ffffff55;padding:4px 10px}
+#menuList{position:absolute;right:10px;top:46px;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:12px;box-shadow:0 8px 24px #0004;overflow:hidden}
+#menuList a{display:block;padding:12px 18px;color:inherit;text-decoration:none;white-space:nowrap}#menuList a:hover{background:var(--ok)}
+main{max-width:760px;margin:0 auto;padding:14px}
+.home{min-height:calc(100vh - 60px);background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;border-radius:0}
+.home figure{margin:0;text-align:center}.home img{width:min(42vw,170px);border-radius:50%;cursor:pointer;background:#fff;box-shadow:0 6px 18px #0005;transition:transform .12s}.home img:active{transform:scale(.94)}
+.home figcaption{font-weight:700;margin-top:6px;background:#000a;color:#fff;border-radius:8px;padding:2px 12px;display:inline-block}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px;color:var(--mut);font-size:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.grid h3{grid-column:1/-1;margin:14px 0 2px;font-size:14px;color:var(--mut)}
+.cell{position:relative;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:clamp(18px,5.4vw,30px);background:var(--ok);border:1px solid var(--bd);border-radius:10px;cursor:pointer;user-select:none;transition:transform .08s}
+.cell:active{transform:scale(.92)}.cell.no{background:var(--card);opacity:.75}.cell.now{background:var(--now);outline:3px solid var(--ac)}
+.cell i{position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%}
+.list{display:grid;gap:8px}.num{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;cursor:pointer}
+.num.now{outline:3px solid var(--ac);background:var(--ok)}.num b{font-size:30px;min-width:96px}.num .v{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut)}.num small{color:var(--warn);display:block}
+.nav{display:flex;justify-content:space-between;margin:18px 0}.txt{white-space:pre-wrap;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
+.stars button{font-size:34px;background:none;border:0;color:var(--warn);padding:0 4px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#222;color:#fff;padding:10px 18px;border-radius:24px;opacity:0;pointer-events:none;transition:.2s;max-width:90vw;text-align:center}#toast.on{opacity:1;transform:translate(-50%,0)}
