@@ -1,8 +1,25 @@
-import { useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { LanguageCode } from '../../../packages/shared-types/src/index';
 import { loadLanguagePreference, saveLanguagePreference } from './languagePreference';
+import { LessonList, ScriptLessonView } from './LessonViews';
+import {
+  emptyLessonProgress,
+  loadLessonPack,
+  loadLessonProgress,
+  recordLessonOpened,
+  recordSymbolSeen,
+  saveLessonProgress,
+  type LessonSymbol,
+  type ScriptLesson,
+  type ScriptLessonPack,
+} from './lessonModules';
 
-type Screen = 'home' | 'lessons' | 'settings';
+type Screen = 'home' | 'lessons' | 'lesson' | 'settings';
+
+type StorageAdapter = Pick<Storage, 'getItem' | 'setItem'>;
+type LessonPackRegistry = Partial<Record<LanguageCode, unknown>>;
+
+const bundledLessonPacks: LessonPackRegistry = {};
 
 const languages: Array<{ code: LanguageCode; name: string; script: string }> = [
   { code: 'am', name: 'Amharic', script: 'Fidel script' },
@@ -14,9 +31,9 @@ const languageDetails: Record<LanguageCode, { name: string; script: string }> = 
   om: { name: 'Afaan Oromo', script: 'Qubee' },
 };
 
-function readInitialLanguage(): { language: LanguageCode | null; error: string | null } {
+function readInitialLanguage(storage: Pick<Storage, 'getItem'>): { language: LanguageCode | null; error: string | null } {
   try {
-    return { language: loadLanguagePreference(window.localStorage), error: null };
+    return { language: loadLanguagePreference(storage), error: null };
   } catch {
     return { language: null, error: 'This device could not read saved settings.' };
   }
@@ -61,16 +78,33 @@ function LanguageChoices({
   );
 }
 
-function App() {
-  const [initial] = useState(readInitialLanguage);
+export function LearnerApp({
+  packs = bundledLessonPacks,
+  storage,
+}: {
+  packs?: LessonPackRegistry;
+  storage?: StorageAdapter;
+}) {
+  const [browserStorage] = useState<StorageAdapter>(() => ({
+    getItem: (key) => window.localStorage.getItem(key),
+    setItem: (key, value) => window.localStorage.setItem(key, value),
+  }));
+  const localStorage = storage ?? browserStorage;
+  const [initial] = useState(() => readInitialLanguage(localStorage));
   const [language, setLanguage] = useState<LanguageCode | null>(initial.language);
   const [screen, setScreen] = useState<Screen>('home');
   const [storageError, setStorageError] = useState(initial.error);
+  const [lessonId, setLessonId] = useState<string | null>(null);
+  const [symbolId, setSymbolId] = useState<string | null>(null);
+  const [unavailableAudio, setUnavailableAudio] = useState<string[]>([]);
 
   function chooseLanguage(nextLanguage: LanguageCode) {
     try {
-      saveLanguagePreference(window.localStorage, nextLanguage);
+      saveLanguagePreference(localStorage, nextLanguage);
       setLanguage(nextLanguage);
+      setLessonId(null);
+      setSymbolId(null);
+      setUnavailableAudio([]);
       setStorageError(null);
     } catch {
       setStorageError('Your language choice could not be saved. Check this device’s storage settings and try again.');
@@ -78,6 +112,74 @@ function App() {
   }
 
   const currentLanguage = language ? languageDetails[language] : null;
+  const packValue = language ? packs[language] : undefined;
+  const packLoad = language
+    ? packValue === undefined
+      ? { ok: false as const, errors: ['No approved lesson pack is available offline.'] }
+      : loadLessonPack(packValue, language)
+    : null;
+  const pack = packLoad?.ok ? packLoad.pack : null;
+  const progressLoad = language && pack
+    ? loadLessonProgress(localStorage, language, pack.version, pack)
+    : null;
+  const progress = progressLoad?.ok ? progressLoad.progress : null;
+  const activeLesson = pack?.lessons.find((lesson) => lesson.id === lessonId) ?? null;
+  const totalSymbols = pack?.lessons.reduce((total, lesson) => total + lesson.symbols.length, 0) ?? 0;
+  const approvedAudioPaths = useMemo(
+    () => [...new Set(pack?.lessons.flatMap((lesson) => lesson.symbols.flatMap((symbol) => symbol.audio ? [symbol.audio.path] : [])) ?? [])],
+    [pack],
+  );
+
+  useEffect(() => {
+    if (approvedAudioPaths.length === 0 || !('serviceWorker' in navigator)) return undefined;
+    const cacheApprovedAudio = () => {
+      navigator.serviceWorker.controller?.postMessage({
+        type: 'CACHE_APPROVED_AUDIO',
+        paths: approvedAudioPaths,
+      });
+    };
+    cacheApprovedAudio();
+    navigator.serviceWorker.addEventListener('controllerchange', cacheApprovedAudio);
+    return () => navigator.serviceWorker.removeEventListener('controllerchange', cacheApprovedAudio);
+  }, [approvedAudioPaths]);
+
+  function saveProgress(nextProgress: ReturnType<typeof emptyLessonProgress>) {
+    try {
+      saveLessonProgress(localStorage, nextProgress);
+    } catch {
+      setStorageError('Lesson progress could not be saved on this device.');
+    }
+  }
+
+  function openLesson(lesson: ScriptLesson) {
+    if (!pack || !language) return;
+    setLessonId(lesson.id);
+    setSymbolId(null);
+    setScreen('lesson');
+    const current = loadLessonProgress(localStorage, language, pack.version, pack);
+    if (!current.ok) setStorageError(current.errors.join(' '));
+    const progress = current.ok ? current.progress : emptyLessonProgress(language, pack.version);
+    saveProgress(recordLessonOpened(progress, lesson.id));
+  }
+
+  function openSymbol(symbol: LessonSymbol) {
+    if (!pack || !language) return;
+    setSymbolId(symbol.id);
+    const current = loadLessonProgress(localStorage, language, pack.version, pack);
+    if (!current.ok) setStorageError(current.errors.join(' '));
+    const progress = current.ok ? current.progress : emptyLessonProgress(language, pack.version);
+    saveProgress(recordSymbolSeen(progress, symbol.id));
+  }
+
+  function returnToLessons() {
+    setLessonId(null);
+    setSymbolId(null);
+    setScreen('lessons');
+  }
+
+  function markAudioUnavailable(id: string) {
+    setUnavailableAudio((current) => current.includes(id) ? current : [...current, id]);
+  }
 
   return (
     <div className="app-shell">
@@ -130,7 +232,13 @@ function App() {
                     <span className="journey-tag"><span className="status-dot" />Saved on device</span>
                   </div>
                   <h2>{currentLanguage.name} <span className="journey-separator">/</span> {currentLanguage.script}</h2>
-                  <p>Your learning space is ready. Lessons will appear here when reviewed content is available.</p>
+                  {pack && progress ? (
+                    <p>{progress.seenSymbolIds.length} of {totalSymbols} symbols opened across {pack.lessons.length} reviewed lessons. This records visits only, not learning or mastery.</p>
+                  ) : pack ? (
+                    <p>Approved lessons are on this device, but saved visit progress could not be read.</p>
+                  ) : (
+                    <p>Your learning space is ready. Approved {currentLanguage.name} lessons will appear here when a reviewed pack is available.</p>
+                  )}
                   <button className="primary-button" type="button" onClick={() => setScreen('lessons')}>
                     Explore lessons <span aria-hidden="true">↗</span>
                   </button>
@@ -139,21 +247,41 @@ function App() {
                   <span className="offline-symbol" aria-hidden="true">⌁</span>
                   <span><strong>Ready when you are.</strong> The app shell and your language choice are available offline.</span>
                 </aside>
+                {progressLoad && !progressLoad.ok && (
+                  <p className="storage-alert" role="alert">Saved lesson progress could not be read. Reopen a lesson to start a fresh local visit record.</p>
+                )}
               </section>
             )}
 
             {currentLanguage && screen === 'lessons' && (
-              <section className="content-screen" aria-labelledby="lessons-title">
-                <p className="eyebrow">YOUR LIBRARY</p>
-                <h1 id="lessons-title">Lessons</h1>
-                <p className="screen-intro">Your {currentLanguage.name} learning materials will live here.</p>
-                <article className="empty-card">
-                  <span className="empty-icon"><Icon name="book" /></span>
-                  <h2>No lessons here just yet</h2>
-                  <p>Reviewed {currentLanguage.name} lessons will appear here when they’re available on your device.</p>
-                  <div className="empty-language"><span className="empty-language-mark">{language === 'am' ? 'አ' : 'Q'}</span><span>{currentLanguage.name}<small>{currentLanguage.script} learning path</small></span></div>
-                </article>
-              </section>
+              <>
+                <LessonList
+                  language={language}
+                  languageName={currentLanguage.name}
+                  scriptName={currentLanguage.script}
+                  lessons={pack?.lessons ?? null}
+                  progress={progress}
+                  packRejected={packValue !== undefined && packLoad !== null && !packLoad.ok}
+                  onOpenLesson={openLesson}
+                />
+                {progressLoad && !progressLoad.ok && (
+                  <p className="storage-alert" role="alert">Saved progress could not be read. Reopen a lesson to start a fresh local visit record.</p>
+                )}
+              </>
+            )}
+
+            {currentLanguage && screen === 'lesson' && activeLesson && (
+              <ScriptLessonView
+                language={language}
+                lesson={activeLesson}
+                progress={progress}
+                selectedSymbolId={symbolId}
+                unavailableAudio={unavailableAudio}
+                progressError={progressLoad !== null && !progressLoad.ok}
+                onBack={returnToLessons}
+                onOpenSymbol={openSymbol}
+                onAudioError={markAudioUnavailable}
+              />
             )}
 
             {currentLanguage && screen === 'settings' && (
@@ -182,11 +310,11 @@ function App() {
           ['settings', 'Settings', 'settings'],
         ] as const).map(([id, label, icon]) => (
           <button
-            className={`nav-item${screen === id ? ' active' : ''}`}
+            className={`nav-item${screen === id || (id === 'lessons' && screen === 'lesson') ? ' active' : ''}`}
             type="button"
             key={id}
-            aria-current={screen === id ? 'page' : undefined}
-            onClick={() => setScreen(id)}
+            aria-current={screen === id || (id === 'lessons' && screen === 'lesson') ? 'page' : undefined}
+            onClick={() => id === 'lessons' ? returnToLessons() : setScreen(id)}
           >
             <Icon name={icon} />
             <span>{label}</span>
@@ -197,4 +325,6 @@ function App() {
   );
 }
 
-export default App;
+export default function App() {
+  return <LearnerApp />;
+}

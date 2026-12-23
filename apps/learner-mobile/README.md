@@ -3,10 +3,24 @@
 Phase 1 learner application built with React, TypeScript, Vite and Capacitor. It
 provides an offline-capable application shell, language selection for Amharic
 and Afaan Oromo, and Home, Lessons and Settings screens. The selected learning
-language is stored on the device.
+language and symbol-visit progress are stored on the device.
 
-No reviewed lesson pack is included yet, so the Lessons screen shows an honest
-empty state rather than unpublished or invented language content.
+The lesson flow supports Amharic Fidel families grouped by vowel order and
+Afaan Oromo Qubee letter/digraph groups. Bundled content is runtime-validated
+for language, approval, independent review, provenance, symbol grouping, and
+local-only reviewed audio before it can be shown. Approved lesson bundles and
+licensed audio are not present in the repository yet, so both modules
+intentionally show an unavailable-content state; no example lesson data is
+shipped.
+
+Progress records which lessons and symbols were opened. It does not represent
+correctness, learning, or mastery. Bundled approved lesson data is part of the
+cached application shell. Reviewed local audio paths are pre-cached when the
+approved pack is loaded; the Capacitor Android app also packages local assets
+with its web bundle.
+
+Audio-less symbols and failed local recordings display an accessible text
+alternative. Audio is never substituted from another symbol.
 
 ## Development
 
