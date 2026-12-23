@@ -1,0 +1,2576 @@
+[
+ {
+  "char": "ሀ",
+  "code": "U+1200",
+  "row": 1,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1200.mp3"
+ },
+ {
+  "char": "ሁ",
+  "code": "U+1201",
+  "row": 1,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1201.mp3"
+ },
+ {
+  "char": "ሂ",
+  "code": "U+1202",
+  "row": 1,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1202.mp3"
+ },
+ {
+  "char": "ሃ",
+  "code": "U+1203",
+  "row": 1,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1203.mp3"
+ },
+ {
+  "char": "ሄ",
+  "code": "U+1204",
+  "row": 1,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1204.mp3"
+ },
+ {
+  "char": "ህ",
+  "code": "U+1205",
+  "row": 1,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1205.mp3"
+ },
+ {
+  "char": "ሆ",
+  "code": "U+1206",
+  "row": 1,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1206.mp3"
+ },
+ {
+  "char": "ለ",
+  "code": "U+1208",
+  "row": 2,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1208.mp3"
+ },
+ {
+  "char": "ሉ",
+  "code": "U+1209",
+  "row": 2,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1209.mp3"
+ },
+ {
+  "char": "ሊ",
+  "code": "U+120A",
+  "row": 2,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/120a.mp3"
+ },
+ {
+  "char": "ላ",
+  "code": "U+120B",
+  "row": 2,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/120b.mp3"
+ },
+ {
+  "char": "ሌ",
+  "code": "U+120C",
+  "row": 2,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/120c.mp3"
+ },
+ {
+  "char": "ል",
+  "code": "U+120D",
+  "row": 2,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/120d.mp3"
+ },
+ {
+  "char": "ሎ",
+  "code": "U+120E",
+  "row": 2,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/120e.mp3"
+ },
+ {
+  "char": "ሐ",
+  "code": "U+1210",
+  "row": 3,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1210.mp3"
+ },
+ {
+  "char": "ሑ",
+  "code": "U+1211",
+  "row": 3,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1211.mp3"
+ },
+ {
+  "char": "ሒ",
+  "code": "U+1212",
+  "row": 3,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1212.mp3"
+ },
+ {
+  "char": "ሓ",
+  "code": "U+1213",
+  "row": 3,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1213.mp3"
+ },
+ {
+  "char": "ሔ",
+  "code": "U+1214",
+  "row": 3,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1214.mp3"
+ },
+ {
+  "char": "ሕ",
+  "code": "U+1215",
+  "row": 3,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1215.mp3"
+ },
+ {
+  "char": "ሖ",
+  "code": "U+1216",
+  "row": 3,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1216.mp3"
+ },
+ {
+  "char": "መ",
+  "code": "U+1218",
+  "row": 4,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1218.mp3"
+ },
+ {
+  "char": "ሙ",
+  "code": "U+1219",
+  "row": 4,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1219.mp3"
+ },
+ {
+  "char": "ሚ",
+  "code": "U+121A",
+  "row": 4,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/121a.mp3"
+ },
+ {
+  "char": "ማ",
+  "code": "U+121B",
+  "row": 4,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/121b.mp3"
+ },
+ {
+  "char": "ሜ",
+  "code": "U+121C",
+  "row": 4,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/121c.mp3"
+ },
+ {
+  "char": "ም",
+  "code": "U+121D",
+  "row": 4,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/121d.mp3"
+ },
+ {
+  "char": "ሞ",
+  "code": "U+121E",
+  "row": 4,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/121e.mp3"
+ },
+ {
+  "char": "ሠ",
+  "code": "U+1220",
+  "row": 5,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1220.mp3"
+ },
+ {
+  "char": "ሡ",
+  "code": "U+1221",
+  "row": 5,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1221.mp3"
+ },
+ {
+  "char": "ሢ",
+  "code": "U+1222",
+  "row": 5,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1222.mp3"
+ },
+ {
+  "char": "ሣ",
+  "code": "U+1223",
+  "row": 5,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1223.mp3"
+ },
+ {
+  "char": "ሤ",
+  "code": "U+1224",
+  "row": 5,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1224.mp3"
+ },
+ {
+  "char": "ሥ",
+  "code": "U+1225",
+  "row": 5,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1225.mp3"
+ },
+ {
+  "char": "ሦ",
+  "code": "U+1226",
+  "row": 5,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1226.mp3"
+ },
+ {
+  "char": "ረ",
+  "code": "U+1228",
+  "row": 6,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1228.mp3"
+ },
+ {
+  "char": "ሩ",
+  "code": "U+1229",
+  "row": 6,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1229.mp3"
+ },
+ {
+  "char": "ሪ",
+  "code": "U+122A",
+  "row": 6,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/122a.mp3"
+ },
+ {
+  "char": "ራ",
+  "code": "U+122B",
+  "row": 6,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/122b.mp3"
+ },
+ {
+  "char": "ሬ",
+  "code": "U+122C",
+  "row": 6,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/122c.mp3"
+ },
+ {
+  "char": "ር",
+  "code": "U+122D",
+  "row": 6,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/122d.mp3"
+ },
+ {
+  "char": "ሮ",
+  "code": "U+122E",
+  "row": 6,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/122e.mp3"
+ },
+ {
+  "char": "ሰ",
+  "code": "U+1230",
+  "row": 7,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1230.mp3"
+ },
+ {
+  "char": "ሱ",
+  "code": "U+1231",
+  "row": 7,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1231.mp3"
+ },
+ {
+  "char": "ሲ",
+  "code": "U+1232",
+  "row": 7,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1232.mp3"
+ },
+ {
+  "char": "ሳ",
+  "code": "U+1233",
+  "row": 7,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1233.mp3"
+ },
+ {
+  "char": "ሴ",
+  "code": "U+1234",
+  "row": 7,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1234.mp3"
+ },
+ {
+  "char": "ስ",
+  "code": "U+1235",
+  "row": 7,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1235.mp3"
+ },
+ {
+  "char": "ሶ",
+  "code": "U+1236",
+  "row": 7,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1236.mp3"
+ },
+ {
+  "char": "ሸ",
+  "code": "U+1238",
+  "row": 8,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1238.mp3"
+ },
+ {
+  "char": "ሹ",
+  "code": "U+1239",
+  "row": 8,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1239.mp3"
+ },
+ {
+  "char": "ሺ",
+  "code": "U+123A",
+  "row": 8,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/123a.mp3"
+ },
+ {
+  "char": "ሻ",
+  "code": "U+123B",
+  "row": 8,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/123b.mp3"
+ },
+ {
+  "char": "ሼ",
+  "code": "U+123C",
+  "row": 8,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/123c.mp3"
+ },
+ {
+  "char": "ሽ",
+  "code": "U+123D",
+  "row": 8,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/123d.mp3"
+ },
+ {
+  "char": "ሾ",
+  "code": "U+123E",
+  "row": 8,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/123e.mp3"
+ },
+ {
+  "char": "ቀ",
+  "code": "U+1240",
+  "row": 9,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1240.mp3"
+ },
+ {
+  "char": "ቁ",
+  "code": "U+1241",
+  "row": 9,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1241.mp3"
+ },
+ {
+  "char": "ቂ",
+  "code": "U+1242",
+  "row": 9,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1242.mp3"
+ },
+ {
+  "char": "ቃ",
+  "code": "U+1243",
+  "row": 9,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1243.mp3"
+ },
+ {
+  "char": "ቄ",
+  "code": "U+1244",
+  "row": 9,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1244.mp3"
+ },
+ {
+  "char": "ቅ",
+  "code": "U+1245",
+  "row": 9,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1245.mp3"
+ },
+ {
+  "char": "ቆ",
+  "code": "U+1246",
+  "row": 9,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1246.mp3"
+ },
+ {
+  "char": "በ",
+  "code": "U+1260",
+  "row": 10,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1260.mp3"
+ },
+ {
+  "char": "ቡ",
+  "code": "U+1261",
+  "row": 10,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1261.mp3"
+ },
+ {
+  "char": "ቢ",
+  "code": "U+1262",
+  "row": 10,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1262.mp3"
+ },
+ {
+  "char": "ባ",
+  "code": "U+1263",
+  "row": 10,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1263.mp3"
+ },
+ {
+  "char": "ቤ",
+  "code": "U+1264",
+  "row": 10,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1264.mp3"
+ },
+ {
+  "char": "ብ",
+  "code": "U+1265",
+  "row": 10,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1265.mp3"
+ },
+ {
+  "char": "ቦ",
+  "code": "U+1266",
+  "row": 10,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1266.mp3"
+ },
+ {
+  "char": "ተ",
+  "code": "U+1270",
+  "row": 11,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1270.mp3"
+ },
+ {
+  "char": "ቱ",
+  "code": "U+1271",
+  "row": 11,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1271.mp3"
+ },
+ {
+  "char": "ቲ",
+  "code": "U+1272",
+  "row": 11,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1272.mp3"
+ },
+ {
+  "char": "ታ",
+  "code": "U+1273",
+  "row": 11,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1273.mp3"
+ },
+ {
+  "char": "ቴ",
+  "code": "U+1274",
+  "row": 11,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1274.mp3"
+ },
+ {
+  "char": "ት",
+  "code": "U+1275",
+  "row": 11,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1275.mp3"
+ },
+ {
+  "char": "ቶ",
+  "code": "U+1276",
+  "row": 11,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1276.mp3"
+ },
+ {
+  "char": "ቸ",
+  "code": "U+1278",
+  "row": 12,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1278.mp3"
+ },
+ {
+  "char": "ቹ",
+  "code": "U+1279",
+  "row": 12,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1279.mp3"
+ },
+ {
+  "char": "ቺ",
+  "code": "U+127A",
+  "row": 12,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/127a.mp3"
+ },
+ {
+  "char": "ቻ",
+  "code": "U+127B",
+  "row": 12,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/127b.mp3"
+ },
+ {
+  "char": "ቼ",
+  "code": "U+127C",
+  "row": 12,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/127c.mp3"
+ },
+ {
+  "char": "ች",
+  "code": "U+127D",
+  "row": 12,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/127d.mp3"
+ },
+ {
+  "char": "ቾ",
+  "code": "U+127E",
+  "row": 12,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/127e.mp3"
+ },
+ {
+  "char": "ኀ",
+  "code": "U+1280",
+  "row": 13,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1280.mp3"
+ },
+ {
+  "char": "ኁ",
+  "code": "U+1281",
+  "row": 13,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1281.mp3"
+ },
+ {
+  "char": "ኂ",
+  "code": "U+1282",
+  "row": 13,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1282.mp3"
+ },
+ {
+  "char": "ኃ",
+  "code": "U+1283",
+  "row": 13,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1283.mp3"
+ },
+ {
+  "char": "ኄ",
+  "code": "U+1284",
+  "row": 13,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1284.mp3"
+ },
+ {
+  "char": "ኅ",
+  "code": "U+1285",
+  "row": 13,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1285.mp3"
+ },
+ {
+  "char": "ኆ",
+  "code": "U+1286",
+  "row": 13,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1286.mp3"
+ },
+ {
+  "char": "ነ",
+  "code": "U+1290",
+  "row": 14,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1290.mp3"
+ },
+ {
+  "char": "ኑ",
+  "code": "U+1291",
+  "row": 14,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1291.mp3"
+ },
+ {
+  "char": "ኒ",
+  "code": "U+1292",
+  "row": 14,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1292.mp3"
+ },
+ {
+  "char": "ና",
+  "code": "U+1293",
+  "row": 14,
+  "col": 4,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ኔ",
+  "code": "U+1294",
+  "row": 14,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1294.mp3"
+ },
+ {
+  "char": "ን",
+  "code": "U+1295",
+  "row": 14,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1295.mp3"
+ },
+ {
+  "char": "ኖ",
+  "code": "U+1296",
+  "row": 14,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1296.mp3"
+ },
+ {
+  "char": "ኘ",
+  "code": "U+1298",
+  "row": 15,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1298.mp3"
+ },
+ {
+  "char": "ኙ",
+  "code": "U+1299",
+  "row": 15,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1299.mp3"
+ },
+ {
+  "char": "ኚ",
+  "code": "U+129A",
+  "row": 15,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/129a.mp3"
+ },
+ {
+  "char": "ኛ",
+  "code": "U+129B",
+  "row": 15,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/129b.mp3"
+ },
+ {
+  "char": "ኜ",
+  "code": "U+129C",
+  "row": 15,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/129c.mp3"
+ },
+ {
+  "char": "ኝ",
+  "code": "U+129D",
+  "row": 15,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/129d.mp3"
+ },
+ {
+  "char": "ኞ",
+  "code": "U+129E",
+  "row": 15,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/129e.mp3"
+ },
+ {
+  "char": "አ",
+  "code": "U+12A0",
+  "row": 16,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a0.mp3"
+ },
+ {
+  "char": "ኡ",
+  "code": "U+12A1",
+  "row": 16,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a1.mp3"
+ },
+ {
+  "char": "ኢ",
+  "code": "U+12A2",
+  "row": 16,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a2.mp3"
+ },
+ {
+  "char": "ኣ",
+  "code": "U+12A3",
+  "row": 16,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a3.mp3"
+ },
+ {
+  "char": "ኤ",
+  "code": "U+12A4",
+  "row": 16,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a4.mp3"
+ },
+ {
+  "char": "እ",
+  "code": "U+12A5",
+  "row": 16,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a5.mp3"
+ },
+ {
+  "char": "ኦ",
+  "code": "U+12A6",
+  "row": 16,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a6.mp3"
+ },
+ {
+  "char": "ከ",
+  "code": "U+12A8",
+  "row": 17,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a8.mp3"
+ },
+ {
+  "char": "ኩ",
+  "code": "U+12A9",
+  "row": 17,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a9.mp3"
+ },
+ {
+  "char": "ኪ",
+  "code": "U+12AA",
+  "row": 17,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12aa.mp3"
+ },
+ {
+  "char": "ካ",
+  "code": "U+12AB",
+  "row": 17,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ab.mp3"
+ },
+ {
+  "char": "ኬ",
+  "code": "U+12AC",
+  "row": 17,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ac.mp3"
+ },
+ {
+  "char": "ክ",
+  "code": "U+12AD",
+  "row": 17,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ad.mp3"
+ },
+ {
+  "char": "ኮ",
+  "code": "U+12AE",
+  "row": 17,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ae.mp3"
+ },
+ {
+  "char": "ኸ",
+  "code": "U+12B8",
+  "row": 18,
+  "col": 1,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ኹ",
+  "code": "U+12B9",
+  "row": 18,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12b9.mp3"
+ },
+ {
+  "char": "ኺ",
+  "code": "U+12BA",
+  "row": 18,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ba.mp3"
+ },
+ {
+  "char": "ኻ",
+  "code": "U+12BB",
+  "row": 18,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12bb.mp3"
+ },
+ {
+  "char": "ኼ",
+  "code": "U+12BC",
+  "row": 18,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12bc.mp3"
+ },
+ {
+  "char": "ኽ",
+  "code": "U+12BD",
+  "row": 18,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12bd.mp3"
+ },
+ {
+  "char": "ኾ",
+  "code": "U+12BE",
+  "row": 18,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12be.mp3"
+ },
+ {
+  "char": "ወ",
+  "code": "U+12C8",
+  "row": 19,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12c8.mp3"
+ },
+ {
+  "char": "ዉ",
+  "code": "U+12C9",
+  "row": 19,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12c9.mp3"
+ },
+ {
+  "char": "ዊ",
+  "code": "U+12CA",
+  "row": 19,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ca.mp3"
+ },
+ {
+  "char": "ዋ",
+  "code": "U+12CB",
+  "row": 19,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12cb.mp3"
+ },
+ {
+  "char": "ዌ",
+  "code": "U+12CC",
+  "row": 19,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12cc.mp3"
+ },
+ {
+  "char": "ው",
+  "code": "U+12CD",
+  "row": 19,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12cd.mp3"
+ },
+ {
+  "char": "ዎ",
+  "code": "U+12CE",
+  "row": 19,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ce.mp3"
+ },
+ {
+  "char": "ዐ",
+  "code": "U+12D0",
+  "row": 20,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d0.mp3"
+ },
+ {
+  "char": "ዑ",
+  "code": "U+12D1",
+  "row": 20,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d1.mp3"
+ },
+ {
+  "char": "ዒ",
+  "code": "U+12D2",
+  "row": 20,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d2.mp3"
+ },
+ {
+  "char": "ዓ",
+  "code": "U+12D3",
+  "row": 20,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d3.mp3"
+ },
+ {
+  "char": "ዔ",
+  "code": "U+12D4",
+  "row": 20,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d4.mp3"
+ },
+ {
+  "char": "ዕ",
+  "code": "U+12D5",
+  "row": 20,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d5.mp3"
+ },
+ {
+  "char": "ዖ",
+  "code": "U+12D6",
+  "row": 20,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d6.mp3"
+ },
+ {
+  "char": "ዘ",
+  "code": "U+12D8",
+  "row": 21,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d8.mp3"
+ },
+ {
+  "char": "ዙ",
+  "code": "U+12D9",
+  "row": 21,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12d9.mp3"
+ },
+ {
+  "char": "ዚ",
+  "code": "U+12DA",
+  "row": 21,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12da.mp3"
+ },
+ {
+  "char": "ዛ",
+  "code": "U+12DB",
+  "row": 21,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12db.mp3"
+ },
+ {
+  "char": "ዜ",
+  "code": "U+12DC",
+  "row": 21,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12dc.mp3"
+ },
+ {
+  "char": "ዝ",
+  "code": "U+12DD",
+  "row": 21,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12dd.mp3"
+ },
+ {
+  "char": "ዞ",
+  "code": "U+12DE",
+  "row": 21,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12de.mp3"
+ },
+ {
+  "char": "ዠ",
+  "code": "U+12E0",
+  "row": 22,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e0.mp3"
+ },
+ {
+  "char": "ዡ",
+  "code": "U+12E1",
+  "row": 22,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e1.mp3"
+ },
+ {
+  "char": "ዢ",
+  "code": "U+12E2",
+  "row": 22,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e2.mp3"
+ },
+ {
+  "char": "ዣ",
+  "code": "U+12E3",
+  "row": 22,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e3.mp3"
+ },
+ {
+  "char": "ዤ",
+  "code": "U+12E4",
+  "row": 22,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e4.mp3"
+ },
+ {
+  "char": "ዥ",
+  "code": "U+12E5",
+  "row": 22,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e5.mp3"
+ },
+ {
+  "char": "ዦ",
+  "code": "U+12E6",
+  "row": 22,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e6.mp3"
+ },
+ {
+  "char": "የ",
+  "code": "U+12E8",
+  "row": 23,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e8.mp3"
+ },
+ {
+  "char": "ዩ",
+  "code": "U+12E9",
+  "row": 23,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e9.mp3"
+ },
+ {
+  "char": "ዪ",
+  "code": "U+12EA",
+  "row": 23,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ea.mp3"
+ },
+ {
+  "char": "ያ",
+  "code": "U+12EB",
+  "row": 23,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12eb.mp3"
+ },
+ {
+  "char": "ዬ",
+  "code": "U+12EC",
+  "row": 23,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ec.mp3"
+ },
+ {
+  "char": "ይ",
+  "code": "U+12ED",
+  "row": 23,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ed.mp3"
+ },
+ {
+  "char": "ዮ",
+  "code": "U+12EE",
+  "row": 23,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12ee.mp3"
+ },
+ {
+  "char": "ደ",
+  "code": "U+12F0",
+  "row": 24,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f0.mp3"
+ },
+ {
+  "char": "ዱ",
+  "code": "U+12F1",
+  "row": 24,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f1.mp3"
+ },
+ {
+  "char": "ዲ",
+  "code": "U+12F2",
+  "row": 24,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f2.mp3"
+ },
+ {
+  "char": "ዳ",
+  "code": "U+12F3",
+  "row": 24,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f3.mp3"
+ },
+ {
+  "char": "ዴ",
+  "code": "U+12F4",
+  "row": 24,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f4.mp3"
+ },
+ {
+  "char": "ድ",
+  "code": "U+12F5",
+  "row": 24,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f5.mp3"
+ },
+ {
+  "char": "ዶ",
+  "code": "U+12F6",
+  "row": 24,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f6.mp3"
+ },
+ {
+  "char": "ጀ",
+  "code": "U+1300",
+  "row": 25,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1300.mp3"
+ },
+ {
+  "char": "ጁ",
+  "code": "U+1301",
+  "row": 25,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1301.mp3"
+ },
+ {
+  "char": "ጂ",
+  "code": "U+1302",
+  "row": 25,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1302.mp3"
+ },
+ {
+  "char": "ጃ",
+  "code": "U+1303",
+  "row": 25,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1303.mp3"
+ },
+ {
+  "char": "ጄ",
+  "code": "U+1304",
+  "row": 25,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1304.mp3"
+ },
+ {
+  "char": "ጅ",
+  "code": "U+1305",
+  "row": 25,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1305.mp3"
+ },
+ {
+  "char": "ጆ",
+  "code": "U+1306",
+  "row": 25,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1306.mp3"
+ },
+ {
+  "char": "ገ",
+  "code": "U+1308",
+  "row": 26,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1308.mp3"
+ },
+ {
+  "char": "ጉ",
+  "code": "U+1309",
+  "row": 26,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1309.mp3"
+ },
+ {
+  "char": "ጊ",
+  "code": "U+130A",
+  "row": 26,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/130a.mp3"
+ },
+ {
+  "char": "ጋ",
+  "code": "U+130B",
+  "row": 26,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/130b.mp3"
+ },
+ {
+  "char": "ጌ",
+  "code": "U+130C",
+  "row": 26,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/130c.mp3"
+ },
+ {
+  "char": "ግ",
+  "code": "U+130D",
+  "row": 26,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/130d.mp3"
+ },
+ {
+  "char": "ጎ",
+  "code": "U+130E",
+  "row": 26,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/130e.mp3"
+ },
+ {
+  "char": "ጠ",
+  "code": "U+1320",
+  "row": 27,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1320.mp3"
+ },
+ {
+  "char": "ጡ",
+  "code": "U+1321",
+  "row": 27,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1321.mp3"
+ },
+ {
+  "char": "ጢ",
+  "code": "U+1322",
+  "row": 27,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1322.mp3"
+ },
+ {
+  "char": "ጣ",
+  "code": "U+1323",
+  "row": 27,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1323.mp3"
+ },
+ {
+  "char": "ጤ",
+  "code": "U+1324",
+  "row": 27,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1324.mp3"
+ },
+ {
+  "char": "ጥ",
+  "code": "U+1325",
+  "row": 27,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1325.mp3"
+ },
+ {
+  "char": "ጦ",
+  "code": "U+1326",
+  "row": 27,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1326.mp3"
+ },
+ {
+  "char": "ጨ",
+  "code": "U+1328",
+  "row": 28,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1328.mp3"
+ },
+ {
+  "char": "ጩ",
+  "code": "U+1329",
+  "row": 28,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1329.mp3"
+ },
+ {
+  "char": "ጪ",
+  "code": "U+132A",
+  "row": 28,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/132a.mp3"
+ },
+ {
+  "char": "ጫ",
+  "code": "U+132B",
+  "row": 28,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/132b.mp3"
+ },
+ {
+  "char": "ጬ",
+  "code": "U+132C",
+  "row": 28,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/132c.mp3"
+ },
+ {
+  "char": "ጭ",
+  "code": "U+132D",
+  "row": 28,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/132d.mp3"
+ },
+ {
+  "char": "ጮ",
+  "code": "U+132E",
+  "row": 28,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/132e.mp3"
+ },
+ {
+  "char": "ጰ",
+  "code": "U+1330",
+  "row": 29,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1330.mp3"
+ },
+ {
+  "char": "ጱ",
+  "code": "U+1331",
+  "row": 29,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1331.mp3"
+ },
+ {
+  "char": "ጲ",
+  "code": "U+1332",
+  "row": 29,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1332.mp3"
+ },
+ {
+  "char": "ጳ",
+  "code": "U+1333",
+  "row": 29,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1333.mp3"
+ },
+ {
+  "char": "ጴ",
+  "code": "U+1334",
+  "row": 29,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1334.mp3"
+ },
+ {
+  "char": "ጵ",
+  "code": "U+1335",
+  "row": 29,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1335.mp3"
+ },
+ {
+  "char": "ጶ",
+  "code": "U+1336",
+  "row": 29,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1336.mp3"
+ },
+ {
+  "char": "ጸ",
+  "code": "U+1338",
+  "row": 30,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1338.mp3"
+ },
+ {
+  "char": "ጹ",
+  "code": "U+1339",
+  "row": 30,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1339.mp3"
+ },
+ {
+  "char": "ጺ",
+  "code": "U+133A",
+  "row": 30,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/133a.mp3"
+ },
+ {
+  "char": "ጻ",
+  "code": "U+133B",
+  "row": 30,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/133b.mp3"
+ },
+ {
+  "char": "ጼ",
+  "code": "U+133C",
+  "row": 30,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/133c.mp3"
+ },
+ {
+  "char": "ጽ",
+  "code": "U+133D",
+  "row": 30,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/133d.mp3"
+ },
+ {
+  "char": "ጾ",
+  "code": "U+133E",
+  "row": 30,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/133e.mp3"
+ },
+ {
+  "char": "ፀ",
+  "code": "U+1340",
+  "row": 31,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1340.mp3"
+ },
+ {
+  "char": "ፁ",
+  "code": "U+1341",
+  "row": 31,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1341.mp3"
+ },
+ {
+  "char": "ፂ",
+  "code": "U+1342",
+  "row": 31,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1342.mp3"
+ },
+ {
+  "char": "ፃ",
+  "code": "U+1343",
+  "row": 31,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1343.mp3"
+ },
+ {
+  "char": "ፄ",
+  "code": "U+1344",
+  "row": 31,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1344.mp3"
+ },
+ {
+  "char": "ፅ",
+  "code": "U+1345",
+  "row": 31,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1345.mp3"
+ },
+ {
+  "char": "ፆ",
+  "code": "U+1346",
+  "row": 31,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1346.mp3"
+ },
+ {
+  "char": "ፈ",
+  "code": "U+1348",
+  "row": 32,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1348.mp3"
+ },
+ {
+  "char": "ፉ",
+  "code": "U+1349",
+  "row": 32,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1349.mp3"
+ },
+ {
+  "char": "ፊ",
+  "code": "U+134A",
+  "row": 32,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/134a.mp3"
+ },
+ {
+  "char": "ፋ",
+  "code": "U+134B",
+  "row": 32,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/134b.mp3"
+ },
+ {
+  "char": "ፌ",
+  "code": "U+134C",
+  "row": 32,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/134c.mp3"
+ },
+ {
+  "char": "ፍ",
+  "code": "U+134D",
+  "row": 32,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/134d.mp3"
+ },
+ {
+  "char": "ፎ",
+  "code": "U+134E",
+  "row": 32,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/134e.mp3"
+ },
+ {
+  "char": "ፐ",
+  "code": "U+1350",
+  "row": 33,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1350.mp3"
+ },
+ {
+  "char": "ፑ",
+  "code": "U+1351",
+  "row": 33,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1351.mp3"
+ },
+ {
+  "char": "ፒ",
+  "code": "U+1352",
+  "row": 33,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1352.mp3"
+ },
+ {
+  "char": "ፓ",
+  "code": "U+1353",
+  "row": 33,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1353.mp3"
+ },
+ {
+  "char": "ፔ",
+  "code": "U+1354",
+  "row": 33,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1354.mp3"
+ },
+ {
+  "char": "ፕ",
+  "code": "U+1355",
+  "row": 33,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1355.mp3"
+ },
+ {
+  "char": "ፖ",
+  "code": "U+1356",
+  "row": 33,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1356.mp3"
+ },
+ {
+  "char": "ቨ",
+  "code": "U+1268",
+  "row": 34,
+  "col": 1,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1268.mp3"
+ },
+ {
+  "char": "ቩ",
+  "code": "U+1269",
+  "row": 34,
+  "col": 2,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1269.mp3"
+ },
+ {
+  "char": "ቪ",
+  "code": "U+126A",
+  "row": 34,
+  "col": 3,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/126a.mp3"
+ },
+ {
+  "char": "ቫ",
+  "code": "U+126B",
+  "row": 34,
+  "col": 4,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/126b.mp3"
+ },
+ {
+  "char": "ቬ",
+  "code": "U+126C",
+  "row": 34,
+  "col": 5,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/126c.mp3"
+ },
+ {
+  "char": "ቭ",
+  "code": "U+126D",
+  "row": 34,
+  "col": 6,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/126d.mp3"
+ },
+ {
+  "char": "ቮ",
+  "code": "U+126E",
+  "row": 34,
+  "col": 7,
+  "group": "base",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/126e.mp3"
+ },
+ {
+  "char": "ቐ",
+  "code": "U+1250",
+  "row": 35,
+  "col": 1,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ቑ",
+  "code": "U+1251",
+  "row": 35,
+  "col": 2,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ቒ",
+  "code": "U+1252",
+  "row": 35,
+  "col": 3,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ቓ",
+  "code": "U+1253",
+  "row": 35,
+  "col": 4,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ቔ",
+  "code": "U+1254",
+  "row": 35,
+  "col": 5,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ቕ",
+  "code": "U+1255",
+  "row": 35,
+  "col": 6,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ቖ",
+  "code": "U+1256",
+  "row": 35,
+  "col": 7,
+  "group": "base",
+  "status": "needs_recording",
+  "audio": null
+ },
+ {
+  "char": "ኰ",
+  "code": "U+12B0",
+  "row": 36,
+  "col": 1,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12b0.mp3"
+ },
+ {
+  "char": "ኲ",
+  "code": "U+12B2",
+  "row": 36,
+  "col": 3,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12b2.mp3"
+ },
+ {
+  "char": "ኳ",
+  "code": "U+12B3",
+  "row": 36,
+  "col": 4,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12b3.mp3"
+ },
+ {
+  "char": "ኴ",
+  "code": "U+12B4",
+  "row": 36,
+  "col": 5,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12b4.mp3"
+ },
+ {
+  "char": "ኵ",
+  "code": "U+12B5",
+  "row": 36,
+  "col": 6,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12b5.mp3"
+ },
+ {
+  "char": "ጐ",
+  "code": "U+1310",
+  "row": 37,
+  "col": 1,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1310.mp3"
+ },
+ {
+  "char": "ጒ",
+  "code": "U+1312",
+  "row": 37,
+  "col": 3,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1312.mp3"
+ },
+ {
+  "char": "ጓ",
+  "code": "U+1313",
+  "row": 37,
+  "col": 4,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1313.mp3"
+ },
+ {
+  "char": "ጔ",
+  "code": "U+1314",
+  "row": 37,
+  "col": 5,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1314.mp3"
+ },
+ {
+  "char": "ጕ",
+  "code": "U+1315",
+  "row": 37,
+  "col": 6,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1315.mp3"
+ },
+ {
+  "char": "ቈ",
+  "code": "U+1248",
+  "row": 38,
+  "col": 1,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1248.mp3"
+ },
+ {
+  "char": "ቍ",
+  "code": "U+124D",
+  "row": 38,
+  "col": 3,
+  "group": "labialized",
+  "status": "needs_listening_check",
+  "audio": "assets/audio/ethiopic/letters/124d.mp3"
+ },
+ {
+  "char": "ቋ",
+  "code": "U+124B",
+  "row": 38,
+  "col": 4,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/124b.mp3"
+ },
+ {
+  "char": "ቌ",
+  "code": "U+124C",
+  "row": 38,
+  "col": 5,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/124c.mp3"
+ },
+ {
+  "char": "ቊ",
+  "code": "U+124A",
+  "row": 38,
+  "col": 6,
+  "group": "labialized",
+  "status": "needs_listening_check",
+  "audio": "assets/audio/ethiopic/letters/124a.mp3"
+ },
+ {
+  "char": "ኈ",
+  "code": "U+1288",
+  "row": 39,
+  "col": 1,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1288.mp3"
+ },
+ {
+  "char": "ኊ",
+  "code": "U+128A",
+  "row": 39,
+  "col": 3,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/128a.mp3"
+ },
+ {
+  "char": "ኋ",
+  "code": "U+128B",
+  "row": 39,
+  "col": 4,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/128b.mp3"
+ },
+ {
+  "char": "ኌ",
+  "code": "U+128C",
+  "row": 39,
+  "col": 5,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/128c.mp3"
+ },
+ {
+  "char": "ኍ",
+  "code": "U+128D",
+  "row": 39,
+  "col": 6,
+  "group": "labialized",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/128d.mp3"
+ },
+ {
+  "char": "ሏ",
+  "code": "U+120F",
+  "row": 40,
+  "col": 1,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/120f.mp3"
+ },
+ {
+  "char": "ሟ",
+  "code": "U+121F",
+  "row": 40,
+  "col": 2,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/121f.mp3"
+ },
+ {
+  "char": "ሯ",
+  "code": "U+122F",
+  "row": 40,
+  "col": 3,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/122f.mp3"
+ },
+ {
+  "char": "ሷ",
+  "code": "U+1237",
+  "row": 40,
+  "col": 4,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1237.mp3"
+ },
+ {
+  "char": "ሿ",
+  "code": "U+123F",
+  "row": 40,
+  "col": 5,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/123f.mp3"
+ },
+ {
+  "char": "ቧ",
+  "code": "U+1267",
+  "row": 40,
+  "col": 6,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1267.mp3"
+ },
+ {
+  "char": "ቷ",
+  "code": "U+1277",
+  "row": 40,
+  "col": 7,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1277.mp3"
+ },
+ {
+  "char": "ቿ",
+  "code": "U+127F",
+  "row": 41,
+  "col": 1,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/127f.mp3"
+ },
+ {
+  "char": "ኗ",
+  "code": "U+1297",
+  "row": 41,
+  "col": 2,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1297.mp3"
+ },
+ {
+  "char": "ኟ",
+  "code": "U+129F",
+  "row": 41,
+  "col": 3,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/129f.mp3"
+ },
+ {
+  "char": "ዟ",
+  "code": "U+12DF",
+  "row": 41,
+  "col": 4,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12df.mp3"
+ },
+ {
+  "char": "ዧ",
+  "code": "U+12E7",
+  "row": 41,
+  "col": 5,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12e7.mp3"
+ },
+ {
+  "char": "ዷ",
+  "code": "U+12F7",
+  "row": 41,
+  "col": 6,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12f7.mp3"
+ },
+ {
+  "char": "ጇ",
+  "code": "U+1307",
+  "row": 41,
+  "col": 7,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1307.mp3"
+ },
+ {
+  "char": "ጧ",
+  "code": "U+1327",
+  "row": 42,
+  "col": 1,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/1327.mp3"
+ },
+ {
+  "char": "ጯ",
+  "code": "U+132F",
+  "row": 42,
+  "col": 2,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/132f.mp3"
+ },
+ {
+  "char": "ፏ",
+  "code": "U+134F",
+  "row": 42,
+  "col": 3,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/134f.mp3"
+ },
+ {
+  "char": "ጿ",
+  "code": "U+133F",
+  "row": 42,
+  "col": 4,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/133f.mp3"
+ },
+ {
+  "char": "ቯ",
+  "code": "U+126F",
+  "row": 42,
+  "col": 5,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/126f.mp3"
+ },
+ {
+  "char": "ዃ",
+  "code": "U+12C3",
+  "row": 42,
+  "col": 6,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12c3.mp3"
+ },
+ {
+  "char": "ኧ",
+  "code": "U+12A7",
+  "row": 42,
+  "col": 7,
+  "group": "extra",
+  "status": "ok",
+  "audio": "assets/audio/ethiopic/letters/12a7.mp3"
+ }
+]

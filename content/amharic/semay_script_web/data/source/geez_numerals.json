@@ -1,0 +1,274 @@
+[
+ {
+  "value": 1,
+  "numeral": "፩",
+  "name": "አሐዱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/1.wav",
+  "review": null
+ },
+ {
+  "value": 2,
+  "numeral": "፪",
+  "name": "ክልኤቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/2.wav",
+  "review": null
+ },
+ {
+  "value": 3,
+  "numeral": "፫",
+  "name": "ሠለስቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/3.wav",
+  "review": null
+ },
+ {
+  "value": 4,
+  "numeral": "፬",
+  "name": "አርባዕቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/4.wav",
+  "review": null
+ },
+ {
+  "value": 5,
+  "numeral": "፭",
+  "name": "ሐምስቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/5.wav",
+  "review": null
+ },
+ {
+  "value": 6,
+  "numeral": "፮",
+  "name": "ስድስቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/6.wav",
+  "review": null
+ },
+ {
+  "value": 7,
+  "numeral": "፯",
+  "name": "ስብዓቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/7.wav",
+  "review": "spelling varies in old app (ስብዓቱ/ሰብዓቱ)"
+ },
+ {
+  "value": 8,
+  "numeral": "፰",
+  "name": "ስመንቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/8.wav",
+  "review": "spelling varies in old app (ስመንቱ/ሰመንቱ)"
+ },
+ {
+  "value": 9,
+  "numeral": "፱",
+  "name": "ተሰዓቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/9.wav",
+  "review": null
+ },
+ {
+  "value": 10,
+  "numeral": "፲",
+  "name": "አሠርቱ",
+  "group": "1-10",
+  "audio": "assets/audio/ethiopic/numerals/10.wav",
+  "review": null
+ },
+ {
+  "value": 11,
+  "numeral": "፲፩",
+  "name": "አሠርቱ ወአሐዱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/11.wav",
+  "review": null
+ },
+ {
+  "value": 12,
+  "numeral": "፲፪",
+  "name": "አሠርቱ ወክልኤቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/12.wav",
+  "review": null
+ },
+ {
+  "value": 13,
+  "numeral": "፲፫",
+  "name": "አሠርቱ ወሠለስቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/13.wav",
+  "review": null
+ },
+ {
+  "value": 14,
+  "numeral": "፲፬",
+  "name": "አሠርቱ ወአርባዕቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/14.wav",
+  "review": null
+ },
+ {
+  "value": 15,
+  "numeral": "፲፭",
+  "name": "አሠርቱ ወሐምስቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/15.wav",
+  "review": null
+ },
+ {
+  "value": 16,
+  "numeral": "፲፮",
+  "name": "አሠርቱ ወስድስቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/16.wav",
+  "review": null
+ },
+ {
+  "value": 17,
+  "numeral": "፲፯",
+  "name": "አሠርቱ ወስብዓቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/17.wav",
+  "review": null
+ },
+ {
+  "value": 18,
+  "numeral": "፲፰",
+  "name": "አሠርቱ ወስመንቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/18.wav",
+  "review": null
+ },
+ {
+  "value": 19,
+  "numeral": "፲፱",
+  "name": "አሠርቱ ወተሰዓቱ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/19.wav",
+  "review": null
+ },
+ {
+  "value": 20,
+  "numeral": "፳",
+  "name": "እስራ",
+  "group": "11-20",
+  "audio": "assets/audio/ethiopic/numerals/20.wav",
+  "review": null
+ },
+ {
+  "value": 30,
+  "numeral": "፴",
+  "name": "ሠላሳ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/30.wav",
+  "review": null
+ },
+ {
+  "value": 40,
+  "numeral": "፵",
+  "name": "አርብዓ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/40.wav",
+  "review": null
+ },
+ {
+  "value": 50,
+  "numeral": "፶",
+  "name": "ሃምሳ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/50.wav",
+  "review": null
+ },
+ {
+  "value": 60,
+  "numeral": "፷",
+  "name": "ስድሳ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/60.wav",
+  "review": "old app table says ሃምሳ, screen says ስድሳ"
+ },
+ {
+  "value": 70,
+  "numeral": "፸",
+  "name": "ሰብዓ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/70.wav",
+  "review": null
+ },
+ {
+  "value": 80,
+  "numeral": "፹",
+  "name": "ሰማንያ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/80.wav",
+  "review": null
+ },
+ {
+  "value": 90,
+  "numeral": "፺",
+  "name": "ተሰዓ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/90.wav",
+  "review": null
+ },
+ {
+  "value": 100,
+  "numeral": "፻",
+  "name": "ምዕት",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/100.wav",
+  "review": null
+ },
+ {
+  "value": 1000,
+  "numeral": "፲፻",
+  "name": "አሠርቱ ምዕት",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/1000.wav",
+  "review": null
+ },
+ {
+  "value": 10000,
+  "numeral": "፻፻",
+  "name": "እልፍ",
+  "group": "tens-and-hundreds",
+  "audio": "assets/audio/ethiopic/numerals/10000.wav",
+  "review": "notation ፻፻ vs ፼ (U+137C): confirm with expert"
+ },
+ {
+  "value": 1000000,
+  "numeral": "፻፻፻",
+  "name": "አእላፋት",
+  "group": "large",
+  "audio": "assets/audio/ethiopic/numerals/1000000.wav",
+  "review": "notation and name: confirm with expert"
+ },
+ {
+  "value": 10000000,
+  "numeral": "፲፻፻፻",
+  "name": "ትእልፊት",
+  "group": "large",
+  "audio": "assets/audio/ethiopic/numerals/10000000.wav",
+  "review": "notation and name: confirm with expert"
+ },
+ {
+  "value": 100000000,
+  "numeral": "፻፻፻፻",
+  "name": "ትልፊታት",
+  "group": "large",
+  "audio": "assets/audio/ethiopic/numerals/100000000.wav",
+  "review": "notation and name: confirm with expert"
+ },
+ {
+  "value": 1000000000,
+  "numeral": "፲፻፻፻፻",
+  "name": "ምእልፊት",
+  "group": "large",
+  "audio": "assets/audio/ethiopic/numerals/1000000000.wav",
+  "review": "notation and name: confirm with expert"
+ }
+]
