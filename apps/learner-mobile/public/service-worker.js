@@ -1,4 +1,4 @@
-const CACHE_NAME = 'semay-shell-v2';
+const CACHE_NAME = 'semay-shell-v3';
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -29,6 +29,37 @@ self.addEventListener('activate', (event) => {
       .filter((name) => name.startsWith('semay-shell-') && name !== CACHE_NAME)
       .map((name) => caches.delete(name)));
     await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data?.type !== 'CACHE_APPROVED_AUDIO' || !Array.isArray(event.data.paths)) {
+    return;
+  }
+
+  event.waitUntil((async () => {
+    const scope = new URL(self.registration.scope);
+    const paths = event.data.paths.map((path) => {
+      if (typeof path !== 'string') {
+        throw new Error('Refusing to cache an invalid approved audio path.');
+      }
+      const segments = path.startsWith('./audio/') ? path.slice('./audio/'.length).split('/') : [];
+      if (segments.length === 0
+        || segments.some((segment) => segment.length === 0 || segment === '.' || segment === '..')
+        || path.includes('%')
+        || path.includes('\\')
+        || path.includes('?')
+        || path.includes('#')) {
+        throw new Error('Refusing to cache an invalid approved audio path.');
+      }
+      const url = new URL(path, scope);
+      if (url.origin !== self.location.origin || !url.pathname.startsWith(scope.pathname)) {
+        throw new Error('Refusing to cache audio outside the application scope.');
+      }
+      return url.href;
+    });
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll(paths);
   })());
 });
 

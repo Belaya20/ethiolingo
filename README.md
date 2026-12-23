@@ -12,7 +12,8 @@ Offline-first learner application, shared TypeScript diagnostic engine and web a
 - Automated contract tests in `tests`.
 - React/TypeScript/Vite learner shell with Home, Lessons and Settings screens.
 - First-use Amharic and Afaan Oromo selection, stored locally, with an offline-capable web shell and Capacitor Android project.
-- No reviewed lesson pack is included; the Lessons screen clearly reports that reviewed lessons are not yet available.
+- Review-gated Fidel/Qubee lesson navigation and local visit tracking.
+- No approved Fidel/Qubee lesson pack is included yet; the app reports this instead of displaying unreviewed characters, explanations or audio.
 
 See [`apps/learner-mobile/README.md`](apps/learner-mobile/README.md) for learner app and Android platform commands.
 
